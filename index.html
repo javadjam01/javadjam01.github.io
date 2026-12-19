@@ -1,0 +1,392 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mohammad Javad Jamshidian</title>
+  <meta name="description" content="M.Sc. student in Computer Systems Architecture at Amirkabir University of Technology (Tehran Polytechnic), focused on Edge AI and embedded systems.">
+  <meta name="color-scheme" content="light dark">
+
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Mohammad Javad Jamshidian">
+  <meta property="og:description" content="M.Sc. student in Computer Systems Architecture focused on Edge AI, firmware, and embedded systems.">
+  <meta property="og:image" content="assets/profile.jpg">
+
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <script>
+    (function () {
+      var root = document.documentElement;
+      try {
+        var saved = localStorage.getItem('theme');
+        var prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+        var theme = saved === 'light' || saved === 'dark' ? saved : (prefersDark ? 'dark' : 'light');
+        root.setAttribute('data-theme', theme);
+      } catch (e) {
+        root.setAttribute('data-theme', 'light');
+      }
+
+      var raw = (window.location.hash || '').replace(/^#/, '').toLowerCase();
+      var valid = raw === 'projects' || raw === 'background' ? raw : 'about';
+      root.setAttribute('data-view', valid);
+    })();
+  </script>
+
+  <link rel="stylesheet" href="styles.css?v=6">
+</head>
+<body id="top">
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <div class="layout">
+    <!-- Persistent Profile Sidebar -->
+    <aside class="profile" aria-label="Profile">
+      <div class="profile-top">
+        <figure class="portrait-frame">
+          <picture>
+            <source srcset="assets/profile.webp" type="image/webp">
+            <img
+              src="assets/profile.jpg"
+              alt="Portrait of Mohammad Javad Jamshidian"
+              width="640"
+              height="640"
+              decoding="sync"
+              fetchpriority="high"
+            >
+          </picture>
+        </figure>
+
+        <div class="profile-identity">
+          <h1 class="profile-name">Mohammad Javad Jamshidian</h1>
+          <div class="profile-meta">
+            <p class="profile-role">M.Sc. Student, Computer Engineering</p>
+            <p class="profile-spec">Computer Systems Architecture</p>
+          </div>
+          <div class="profile-meta profile-uni">
+            <p class="profile-school">Amirkabir University of Technology</p>
+            <p class="profile-campus">Tehran Polytechnic</p>
+          </div>
+        </div>
+      </div>
+
+      <ul class="contact-list" aria-label="Location and links">
+        <li class="contact-item contact-static">
+          <svg class="icon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0Z"/>
+            <circle cx="12" cy="10" r="2.75"/>
+          </svg>
+          <span>Tehran, Iran</span>
+        </li>
+        <li class="contact-item">
+          <a href="https://github.com/javadjam01" target="_blank" rel="noopener noreferrer">
+            <svg class="icon" viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true">
+              <path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0 1 12 6.844a9.59 9.59 0 0 1 2.504.337c1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.02 10.02 0 0 0 22 12.017C22 6.484 17.522 2 12 2Z"/>
+            </svg>
+            <span>GitHub</span>
+          </a>
+        </li>
+        <li class="contact-item">
+          <a href="https://www.linkedin.com/in/javadjam01/" target="_blank" rel="noopener noreferrer">
+            <svg class="icon" viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true">
+              <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77Z"/>
+            </svg>
+            <span>LinkedIn</span>
+          </a>
+        </li>
+        <li class="contact-item">
+          <a href="mailto:javadjam01@gmail.com">
+            <svg class="icon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect x="3" y="5" width="18" height="14" rx="2"/>
+              <path d="m3.5 6.5 8.5 6.25 8.5-6.25"/>
+            </svg>
+            <span>javadjam01@gmail.com</span>
+          </a>
+        </li>
+        <li class="contact-item">
+          <a href="mailto:javadjam@aut.ac.ir">
+            <svg class="icon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect x="3" y="5" width="18" height="14" rx="2"/>
+              <path d="m3.5 6.5 8.5 6.25 8.5-6.25"/>
+            </svg>
+            <span>javadjam@aut.ac.ir</span>
+          </a>
+        </li>
+      </ul>
+    </aside>
+
+    <!-- Tabbed Content Column -->
+    <main id="main" class="content">
+      <div class="tab-bar">
+        <div class="tabs" role="tablist" aria-label="Sections">
+          <button
+            class="tab"
+            type="button"
+            role="tab"
+            id="tab-about"
+            aria-controls="panel-about"
+            aria-selected="true"
+            data-tab="about"
+          >About</button>
+          <button
+            class="tab"
+            type="button"
+            role="tab"
+            id="tab-projects"
+            aria-controls="panel-projects"
+            aria-selected="false"
+            tabindex="-1"
+            data-tab="projects"
+          >Projects</button>
+          <button
+            class="tab"
+            type="button"
+            role="tab"
+            id="tab-background"
+            aria-controls="panel-background"
+            aria-selected="false"
+            tabindex="-1"
+            data-tab="background"
+          >Background</button>
+        </div>
+
+        <button
+          class="theme-toggle"
+          type="button"
+          data-theme-toggle
+          aria-label="Switch color theme"
+          aria-pressed="false"
+          title="Switch color theme"
+        >
+          <svg class="icon-moon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+          </svg>
+          <svg class="icon-sun" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"/>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/>
+          </svg>
+        </button>
+      </div>
+
+      <!-- ABOUT TAB -->
+      <section class="panel" id="panel-about" role="tabpanel" aria-labelledby="tab-about" data-panel="about">
+        <p class="lead">
+          I'm a Computer Engineering graduate and builder interested in how computing systems
+          work across layers, from microcontrollers and computer architecture up to machine
+          learning models.
+        </p>
+        <p class="body-text">
+          My primary area of interest is Edge AI and embedded intelligence: bringing intelligent
+          capabilities closer to physical hardware so applications run reliably within real
+          memory, compute, and energy budgets.
+        </p>
+        <p class="body-text">
+          I prefer learning from first principles by building, understanding how hardware
+          constraints shape software, and putting components together into practical systems
+          rather than staying strictly in high-level abstractions.
+        </p>
+
+        <div class="group about-education">
+          <h2 class="group-title">Education</h2>
+          <div class="edu-item edu-with-mark">
+            <img
+              class="uni-mark uni-mark-mono"
+              src="assets/Amirkabir-University-of-Technology-Logo.svg"
+              alt="Amirkabir University of Technology logo"
+              width="44"
+              height="44"
+            >
+            <div class="edu-copy">
+              <div class="edu-head">
+                <p class="item-title">Amirkabir University of Technology</p>
+                <span class="meta">Sep 2026 – Present</span>
+              </div>
+              <p class="item-sub">M.Sc. in Computer Systems Architecture · Tehran Polytechnic</p>
+            </div>
+          </div>
+          <div class="edu-item edu-with-mark">
+            <img
+              class="uni-mark uni-mark-color"
+              src="assets/University-of-Isfahan-Logo.svg"
+              alt="University of Isfahan logo"
+              width="44"
+              height="44"
+            >
+            <div class="edu-copy">
+              <div class="edu-head">
+                <p class="item-title">University of Isfahan</p>
+                <span class="meta">Sep 2023 – Sep 2026</span>
+              </div>
+              <p class="item-sub">B.Sc. in Computer Engineering</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- PROJECTS TAB -->
+      <section class="panel" id="panel-projects" role="tabpanel" aria-labelledby="tab-projects" data-panel="projects">
+        <div class="projects-list">
+          <article class="project">
+            <div class="project-icon project-icon-img">
+              <picture>
+                <source srcset="assets/slouchd.webp" type="image/webp">
+                <img src="assets/slouchd.png" alt="Slouchd app icon" width="76" height="76" loading="lazy">
+              </picture>
+            </div>
+            <div class="project-body">
+              <div class="project-head">
+                <h2 class="project-title">
+                  <a href="https://github.com/JavadJam01/slouchd" target="_blank" rel="noopener noreferrer">slouchd ↗</a>
+                </h2>
+                <span class="meta">Open Source · SW &amp; HW</span>
+              </div>
+              <p class="body-text">
+                A lightweight, open-source software and hardware posture daemon that warns you when
+                you slouch. Combines a real-time desktop vision app with an ESP32-C3 wearable IMU
+                prototype and wireless feedback.
+              </p>
+              <p class="meta">Python, PySide6, OpenCV, MediaPipe, ESP32-C3, IMU</p>
+            </div>
+          </article>
+
+          <article class="project">
+            <div class="project-icon project-icon-seal">
+              <img
+                src="assets/University-of-Isfahan-Logo.svg"
+                alt="University of Isfahan logo"
+                width="76"
+                height="76"
+              >
+            </div>
+            <div class="project-body">
+              <div class="project-head">
+                <h2 class="project-title">Campus Digital Signage System</h2>
+                <span class="meta">Deployed · Individual</span>
+              </div>
+              <p class="body-text">
+                Commissioned by the Cultural Affairs Office at the University of Isfahan (Khansar
+                Campus). Designed and deployed Linux kiosks for automated posters, news, event
+                countdowns, a campus map, and scheduled Azan playback, covering content management,
+                security hardening, and power tuning.
+              </p>
+              <p class="meta">Linux, Kiosk Systems, Security &amp; Power Management</p>
+            </div>
+          </article>
+
+          <article class="project">
+            <div class="project-icon project-icon-img">
+              <picture>
+                <source srcset="assets/scrollwave.webp" type="image/webp">
+                <img src="assets/scrollwave.png" alt="scrollwave app icon" width="76" height="76" loading="lazy">
+              </picture>
+            </div>
+            <div class="project-body">
+              <div class="project-head">
+                <h2 class="project-title">scrollwave</h2>
+                <span class="meta">Team Project</span>
+              </div>
+              <p class="body-text">
+                A digital wellbeing app that introduces progressively challenging mini-games between
+                short-form videos to discourage compulsive scrolling.
+              </p>
+              <p class="meta">Digital Wellbeing</p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- BACKGROUND TAB -->
+      <section class="panel" id="panel-background" role="tabpanel" aria-labelledby="tab-background" data-panel="background">
+        <div class="group">
+          <h2 class="group-title">Experience &amp; leadership</h2>
+          <div class="edu-item">
+            <div class="edu-head">
+              <p class="item-title">Computer Engineering Scientific Association</p>
+              <span class="meta">Oct 2025 – Sep 2026</span>
+            </div>
+            <p class="item-sub">Central Council Member (Projects Lead), University of Isfahan</p>
+          </div>
+        </div>
+
+        <div class="group">
+          <h2 class="group-title">Skills &amp; tools</h2>
+          <dl class="skills">
+            <div>
+              <dt>Languages</dt>
+              <dd>C, C++, Python</dd>
+            </div>
+            <div>
+              <dt>Embedded</dt>
+              <dd>STM32, ESP32, CubeIDE, CubeMX, PlatformIO</dd>
+            </div>
+            <div>
+              <dt>Vision &amp; UI</dt>
+              <dd>OpenCV, MediaPipe, Qt / PySide6</dd>
+            </div>
+            <div>
+              <dt>Tools</dt>
+              <dd>Linux, Git, Docker, Kubernetes</dd>
+            </div>
+            <div>
+              <dt>Web</dt>
+              <dd>Basic web technologies</dd>
+            </div>
+            <div>
+              <dt>English</dt>
+              <dd>C2 Proficient (Technical &amp; Academic, CEFR)</dd>
+            </div>
+          </dl>
+        </div>
+
+        <div class="group">
+          <h2 class="group-title">Interests</h2>
+          <p class="body-text">
+            TinyML, Edge AI, RTOS, Embedded Linux, embedded systems, and HW–SW integration,
+            including model quantization, inference optimization, and computer architecture for
+            real-time automotive, industrial, and consumer sensing.
+          </p>
+        </div>
+
+        <div class="group">
+          <h2 class="group-title">Education</h2>
+          <div class="edu-item edu-with-mark">
+            <img
+              class="uni-mark uni-mark-mono"
+              src="assets/Amirkabir-University-of-Technology-Logo.svg"
+              alt="Amirkabir University of Technology logo"
+              width="44"
+              height="44"
+            >
+            <div class="edu-copy">
+              <div class="edu-head">
+                <p class="item-title">Amirkabir University of Technology</p>
+                <span class="meta">Sep 2026 – Present</span>
+              </div>
+              <p class="item-sub">M.Sc. in Computer Systems Architecture · Tehran Polytechnic</p>
+            </div>
+          </div>
+          <div class="edu-item edu-with-mark">
+            <img
+              class="uni-mark uni-mark-color"
+              src="assets/University-of-Isfahan-Logo.svg"
+              alt="University of Isfahan logo"
+              width="44"
+              height="44"
+            >
+            <div class="edu-copy">
+              <div class="edu-head">
+                <p class="item-title">University of Isfahan</p>
+                <span class="meta">Sep 2023 – Sep 2026</span>
+              </div>
+              <p class="item-sub">B.Sc. in Computer Engineering</p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

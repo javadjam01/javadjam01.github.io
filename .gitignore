@@ -1,0 +1,6 @@
+# Keep raw unoptimized source photo local (web copies live in assets/)
+profile-pic.png
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
