@@ -687,8 +687,7 @@ html:not([data-view]) [data-panel="about"] {
 
   .tab-bar,
   .theme-toggle,
-  .skip-link,
-  .about-education {
+  .skip-link {
     display: none;
   }
 
