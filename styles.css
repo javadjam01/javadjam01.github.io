@@ -534,9 +534,19 @@ html:not([data-view]) [data-panel="about"] {
 
 .item-title {
   margin: 0 0 0.15rem;
-  font-size: 1.03rem;
+  font-size: 1.01rem;
   font-weight: 600;
   color: var(--ink);
+}
+
+.item-note {
+  font-weight: 400;
+  font-size: 0.9em;
+  color: var(--muted);
+}
+
+.meta-nowrap {
+  white-space: nowrap;
 }
 
 .item-sub {
