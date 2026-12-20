@@ -35,7 +35,7 @@
     })();
   </script>
 
-  <link rel="stylesheet" href="styles.css?v=8">
+  <link rel="stylesheet" href="styles.css?v=9">
 </head>
 <body id="top">
   <a class="skip-link" href="#main">Skip to content</a>
@@ -113,53 +113,60 @@
             <span>javadjam@aut.ac.ir</span>
           </a>
         </li>
-        <li class="contact-item">
-          <a href="Mohammad-Javad-Jamshidian-CV.pdf" type="application/pdf" download="Mohammad-Javad-Jamshidian-CV.pdf">
-            <svg class="icon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-              <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/>
-              <path d="M14 2v6h6"/>
-              <path d="M12 18v-6"/>
-              <path d="m9.5 15.5 2.5 2.5 2.5-2.5"/>
-            </svg>
-            <span>CV (PDF)</span>
-          </a>
-        </li>
       </ul>
     </aside>
 
     <!-- Tabbed Content Column -->
     <main id="main" class="content">
       <div class="tab-bar">
-        <div class="tabs" role="tablist" aria-label="Sections">
-          <button
-            class="tab"
-            type="button"
-            role="tab"
-            id="tab-about"
-            aria-controls="panel-about"
-            aria-selected="true"
-            data-tab="about"
-          >About</button>
-          <button
-            class="tab"
-            type="button"
-            role="tab"
-            id="tab-projects"
-            aria-controls="panel-projects"
-            aria-selected="false"
-            tabindex="-1"
-            data-tab="projects"
-          >Projects</button>
-          <button
-            class="tab"
-            type="button"
-            role="tab"
-            id="tab-background"
-            aria-controls="panel-background"
-            aria-selected="false"
-            tabindex="-1"
-            data-tab="background"
-          >Background</button>
+        <div class="tabs-wrap">
+          <div class="tabs" role="tablist" aria-label="Sections">
+            <button
+              class="tab"
+              type="button"
+              role="tab"
+              id="tab-about"
+              aria-controls="panel-about"
+              aria-selected="true"
+              data-tab="about"
+            >About</button>
+            <button
+              class="tab"
+              type="button"
+              role="tab"
+              id="tab-projects"
+              aria-controls="panel-projects"
+              aria-selected="false"
+              tabindex="-1"
+              data-tab="projects"
+            >Projects</button>
+            <button
+              class="tab"
+              type="button"
+              role="tab"
+              id="tab-background"
+              aria-controls="panel-background"
+              aria-selected="false"
+              tabindex="-1"
+              data-tab="background"
+            >Background</button>
+          </div>
+
+          <a
+            class="tab tab-download"
+            href="Mohammad-Javad-Jamshidian-CV.pdf"
+            type="application/pdf"
+            download="Mohammad-Javad-Jamshidian-CV.pdf"
+            aria-label="Download CV (PDF)"
+            title="Download CV (PDF)"
+          >
+            <span>CV</span>
+            <svg class="tab-download-icon" viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M12 4v12"/>
+              <path d="m7.5 11.5 4.5 4.5 4.5-4.5"/>
+              <path d="M5 20h14"/>
+            </svg>
+          </a>
         </div>
 
         <button
