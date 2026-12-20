@@ -1,0 +1,599 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Mohammad Javad Jamshidian — CV</title>
+  <meta name="author" content="Mohammad Javad Jamshidian">
+  <meta name="description" content="Curriculum Vitae of Mohammad Javad Jamshidian — M.Sc. Student in Computer Engineering (Computer Systems Architecture) at Amirkabir University of Technology (Tehran Polytechnic).">
+  <meta name="keywords" content="Mohammad Javad Jamshidian, CV, Computer Engineering, Computer Systems Architecture, Edge AI, TinyML, Embedded Systems, Amirkabir University of Technology, University of Isfahan">
+  <style>
+    @page {
+      size: A4 portrait;
+      margin: 0;
+    }
+
+    :root {
+      --ink: #0f172a;
+      --text: #273447;
+      --muted: #4b5d75;
+      --subtle: #64748b;
+      --accent: #214a80;
+      --accent-soft: #eef3f9;
+      --rule: #d0dae6;
+      --rule-light: #e2e8f0;
+    }
+
+    *,
+    *::before,
+    *::after {
+      box-sizing: border-box;
+    }
+
+    html,
+    body {
+      margin: 0;
+      padding: 0;
+      width: 210mm;
+      background: #ffffff;
+      color: var(--text);
+      font-family: "Open Sans", "Noto Sans", "Liberation Sans", sans-serif;
+      font-size: 8.6pt;
+      line-height: 1.42;
+      -webkit-font-smoothing: antialiased;
+      font-variant-numeric: tabular-nums;
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    .page {
+      position: relative;
+      width: 210mm;
+      height: 296mm;
+      padding: 13mm 15mm 12mm 15mm;
+      display: flex;
+      flex-direction: column;
+    }
+
+    /* Subtle top accent rule echoing the site palette */
+    .top-bar {
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 2.6mm;
+      background: var(--accent);
+    }
+
+    /* Header */
+    .header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8mm;
+      padding-bottom: 3.8mm;
+      border-bottom: 1.25pt solid var(--accent);
+    }
+
+    .identity {
+      flex: 1;
+      min-width: 0;
+    }
+
+    .name {
+      margin: 0 0 1.4mm;
+      font-size: 21pt;
+      font-weight: 700;
+      line-height: 1.1;
+      letter-spacing: -0.025em;
+      color: var(--ink);
+    }
+
+    .headline {
+      margin: 0 0 0.8mm;
+      font-size: 9.25pt;
+      font-weight: 600;
+      line-height: 1.32;
+      color: var(--accent);
+    }
+
+    .affiliation {
+      margin: 0;
+      font-size: 8.45pt;
+      font-weight: 400;
+      line-height: 1.34;
+      color: var(--muted);
+    }
+
+    .contact {
+      list-style: none;
+      margin: 0.2mm 0 0;
+      padding: 0;
+      display: flex;
+      flex-direction: column;
+      align-items: flex-end;
+      gap: 1.15mm;
+      flex-shrink: 0;
+    }
+
+    .contact li {
+      font-size: 8.05pt;
+      line-height: 1.28;
+      color: var(--text);
+    }
+
+    .contact a,
+    .contact .contact-static {
+      display: inline-flex;
+      align-items: center;
+      gap: 1.8mm;
+    }
+
+    .contact a {
+      color: var(--text);
+    }
+
+    .contact .icon {
+      width: 2.95mm;
+      height: 2.95mm;
+      flex-shrink: 0;
+      color: var(--accent);
+    }
+
+    /* Main content stack */
+    .body {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      justify-content: flex-start;
+      padding-top: 4.8mm;
+    }
+
+    .section {
+      margin-bottom: 4.8mm;
+    }
+
+    .section:last-child {
+      margin-bottom: 0;
+    }
+
+    .section-title {
+      margin: 0 0 2mm;
+      padding-bottom: 0.9mm;
+      border-bottom: 0.75pt solid var(--rule);
+      font-size: 7.65pt;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--accent);
+    }
+
+    /* Summary */
+    .summary-text {
+      margin: 0;
+      font-size: 8.6pt;
+      line-height: 1.47;
+      color: var(--text);
+      text-align: justify;
+      hyphens: auto;
+    }
+
+    /* Entries (Education & Experience) */
+    .entry {
+      margin-bottom: 2.6mm;
+    }
+
+    .entry:last-child {
+      margin-bottom: 0;
+    }
+
+    .edu-entry {
+      display: flex;
+      align-items: center;
+      gap: 3.2mm;
+    }
+
+    .uni-mark {
+      width: 9mm;
+      height: 9mm;
+      object-fit: contain;
+      flex-shrink: 0;
+    }
+
+    .uni-mark-circle {
+      border-radius: 50%;
+    }
+
+    .entry-content {
+      flex: 1;
+      min-width: 0;
+    }
+
+    .entry-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 5mm;
+    }
+
+    .entry-title {
+      margin: 0;
+      font-size: 9.35pt;
+      font-weight: 700;
+      line-height: 1.28;
+      color: var(--ink);
+    }
+
+    .entry-title-note {
+      font-weight: 400;
+      font-size: 8.55pt;
+      color: var(--muted);
+    }
+
+    .entry-date,
+    .entry-tag {
+      font-size: 8.05pt;
+      font-weight: 600;
+      color: var(--muted);
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+
+    .entry-tag {
+      font-weight: 400;
+      font-style: italic;
+    }
+
+    .entry-sub {
+      margin: 0.4mm 0 0;
+      font-size: 8.7pt;
+      font-weight: 600;
+      line-height: 1.32;
+      color: var(--text);
+    }
+
+    .entry-meta {
+      margin: 0.25mm 0 0;
+      font-size: 8.15pt;
+      color: var(--muted);
+      line-height: 1.3;
+    }
+
+    /* Projects */
+    .project {
+      margin-bottom: 3.1mm;
+      padding-left: 3mm;
+      border-left: 1.5pt solid #c2d0e2;
+    }
+
+    .project:last-child {
+      margin-bottom: 0;
+    }
+
+    .project-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.8mm;
+      color: var(--ink);
+    }
+
+    .project-arrow-icon {
+      width: 2.65mm;
+      height: 2.65mm;
+      color: var(--accent);
+      flex-shrink: 0;
+      position: relative;
+      top: -0.15mm;
+    }
+
+    .project-url {
+      display: inline-block;
+      margin-left: 2mm;
+      font-size: 7.5pt;
+      font-weight: 400;
+      color: var(--subtle);
+    }
+
+    .project-bullets {
+      margin: 0.75mm 0 0;
+      padding-left: 3.8mm;
+      list-style-type: disc;
+    }
+
+    .project-bullets li {
+      margin: 0 0 0.5mm;
+      font-size: 8.45pt;
+      line-height: 1.4;
+      color: var(--text);
+    }
+
+    .project-bullets li:last-child {
+      margin-bottom: 0;
+    }
+
+    .project-tech {
+      margin: 0.8mm 0 0;
+      font-size: 7.8pt;
+      line-height: 1.3;
+      color: var(--muted);
+    }
+
+    .project-tech strong {
+      font-weight: 600;
+      color: var(--accent);
+    }
+
+    /* Skills grid */
+    .skills-grid {
+      margin: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 1.1mm;
+    }
+
+    .skill-row {
+      display: grid;
+      grid-template-columns: 28mm minmax(0, 1fr);
+      gap: 3.5mm;
+      align-items: baseline;
+      padding-bottom: 1mm;
+      border-bottom: 0.5pt solid var(--rule-light);
+    }
+
+    .skill-row:last-child {
+      padding-bottom: 0;
+      border-bottom: 0;
+    }
+
+    .skill-row dt {
+      font-size: 8.2pt;
+      font-weight: 700;
+      color: var(--ink);
+    }
+
+    .skill-row dd {
+      margin: 0;
+      font-size: 8.45pt;
+      line-height: 1.34;
+      color: var(--text);
+    }
+
+    .cefr-link {
+      color: var(--accent);
+      border-bottom: 0.5pt solid #9db4d1;
+    }
+
+    /* Interests */
+    .interests-text {
+      margin: 0;
+      font-size: 8.45pt;
+      line-height: 1.45;
+      color: var(--text);
+    }
+  </style>
+</head>
+<body>
+  <div class="page">
+    <div class="top-bar"></div>
+
+    <header class="header">
+      <div class="identity">
+        <h1 class="name">Mohammad Javad Jamshidian</h1>
+        <p class="headline">Computer Engineer &middot; Embedded Systems &amp; Edge AI</p>
+        <p class="affiliation">Amirkabir University of Technology (Tehran Polytechnic) &middot; Tehran, Iran</p>
+      </div>
+
+      <ul class="contact" aria-label="Contact information">
+        <li>
+          <a href="mailto:javadjam01@gmail.com">
+            <span>javadjam01@gmail.com</span>
+            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect x="3" y="5" width="18" height="14" rx="2"/>
+              <path d="m3.5 6.5 8.5 6.25 8.5-6.25"/>
+            </svg>
+          </a>
+        </li>
+        <li>
+          <a href="mailto:javadjam@aut.ac.ir">
+            <span>javadjam@aut.ac.ir</span>
+            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect x="3" y="5" width="18" height="14" rx="2"/>
+              <path d="m3.5 6.5 8.5 6.25 8.5-6.25"/>
+            </svg>
+          </a>
+        </li>
+        <li>
+          <a href="https://github.com/javadjam01">
+            <span>github.com/javadjam01</span>
+            <svg class="icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0 1 12 6.844a9.59 9.59 0 0 1 2.504.337c1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.02 10.02 0 0 0 22 12.017C22 6.484 17.522 2 12 2Z"/>
+            </svg>
+          </a>
+        </li>
+        <li>
+          <a href="https://www.linkedin.com/in/javadjam01/">
+            <span>linkedin.com/in/javadjam01</span>
+            <svg class="icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77Z"/>
+            </svg>
+          </a>
+        </li>
+        <li>
+          <a href="https://javadjam01.github.io/">
+            <span>javadjam01.github.io</span>
+            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="9"/>
+              <path d="M3 12h18"/>
+              <path d="M12 3a13.5 13.5 0 0 1 3.6 9A13.5 13.5 0 0 1 12 21a13.5 13.5 0 0 1-3.6-9A13.5 13.5 0 0 1 12 3Z"/>
+            </svg>
+          </a>
+        </li>
+      </ul>
+    </header>
+
+    <main class="body">
+      <!-- SUMMARY -->
+      <section class="section">
+        <h2 class="section-title">Summary</h2>
+        <p class="summary-text">
+          Computer Engineering graduate and builder interested in how computing systems work across layers,
+          from microcontrollers up to machine learning models. Primary focus on
+          Edge AI and embedded intelligence—bringing intelligent capabilities closer to physical hardware so
+          applications run reliably within real memory, compute, and energy budgets. Prefers learning from
+          first principles by building, understanding how hardware constraints shape software, and putting
+          components together into practical systems rather than staying strictly in high-level abstractions.
+        </p>
+      </section>
+
+      <!-- EDUCATION -->
+      <section class="section">
+        <h2 class="section-title">Education</h2>
+
+        <div class="entry edu-entry">
+          <img
+            class="uni-mark"
+            src="../assets/Amirkabir-University-of-Technology-Logo.svg"
+            alt="Amirkabir University of Technology logo"
+          >
+          <div class="entry-content">
+            <div class="entry-head">
+              <p class="entry-title">
+                Amirkabir University of Technology
+                <span class="entry-title-note">(Tehran Polytechnic)</span>
+              </p>
+              <span class="entry-date">Sep 2026 – Present</span>
+            </div>
+            <p class="entry-sub">M.Sc. in Computer Engineering</p>
+            <p class="entry-meta">Computer Systems Architecture</p>
+          </div>
+        </div>
+
+        <div class="entry edu-entry">
+          <img
+            class="uni-mark uni-mark-circle"
+            src="../assets/University-of-Isfahan-Logo.svg"
+            alt="University of Isfahan logo"
+          >
+          <div class="entry-content">
+            <div class="entry-head">
+              <p class="entry-title">University of Isfahan</p>
+              <span class="entry-date">Sep 2023 – Sep 2026</span>
+            </div>
+            <p class="entry-sub">B.Sc. in Computer Engineering</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- PROJECTS -->
+      <section class="section">
+        <h2 class="section-title">Projects</h2>
+
+        <article class="project">
+          <div class="entry-head">
+            <p class="entry-title">
+              <a class="project-link" href="https://github.com/javadjam01/slouchd">slouchd<svg class="project-arrow-icon" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.25 8.75 8.75 3.25M4.5 3.25h4.25v4.25"/></svg></a>
+              <a class="project-url" href="https://github.com/javadjam01/slouchd">github.com/javadjam01/slouchd</a>
+            </p>
+            <span class="entry-tag">Open Source &middot; Software &amp; Hardware</span>
+          </div>
+          <ul class="project-bullets">
+            <li>Lightweight, open-source software and hardware posture daemon that alerts users when slouching.</li>
+            <li>Combines a real-time desktop vision app with a wearable hardware prototype and wireless feedback.</li>
+          </ul>
+          <p class="project-tech"><strong>Technologies:</strong> Python, PySide6, OpenCV, MediaPipe, ESP32-C3, IMU</p>
+        </article>
+
+        <article class="project">
+          <div class="entry-head">
+            <p class="entry-title">Campus Digital Signage System</p>
+            <span class="entry-tag">Deployed &middot; Individual</span>
+          </div>
+          <ul class="project-bullets">
+            <li>Commissioned by the Cultural Affairs Office at the University of Isfahan (Khansar Campus).</li>
+            <li>Deployed containerized Linux kiosks with automated content syncing (posters, news, event countdowns, prayer times), a campus map, and scheduled Azan playback, covering security hardening and power tuning.</li>
+          </ul>
+          <p class="project-tech"><strong>Technologies:</strong> Linux, Docker, Docker Compose, Nginx, Python, React, TypeScript</p>
+        </article>
+
+        <article class="project">
+          <div class="entry-head">
+            <p class="entry-title">scrollwave</p>
+            <span class="entry-tag">Team Project</span>
+          </div>
+          <ul class="project-bullets">
+            <li>Digital wellbeing app introducing progressively challenging mini-games between short-form videos to discourage compulsive scrolling.</li>
+          </ul>
+          <p class="project-tech"><strong>Focus:</strong> Digital Wellbeing</p>
+        </article>
+      </section>
+
+      <!-- EXPERIENCE & LEADERSHIP -->
+      <section class="section">
+        <h2 class="section-title">Experience &amp; Leadership</h2>
+
+        <div class="entry">
+          <div class="entry-head">
+            <p class="entry-title">Computer Engineering Scientific Association</p>
+            <span class="entry-date">Oct 2025 – Sep 2026</span>
+          </div>
+          <p class="entry-sub">Central Council Member (Projects Lead)</p>
+        </div>
+      </section>
+
+      <!-- SKILLS & TOOLS -->
+      <section class="section">
+        <h2 class="section-title">Skills &amp; Tools</h2>
+
+        <dl class="skills-grid">
+          <div class="skill-row">
+            <dt>Languages</dt>
+            <dd>C, C++, Python, VHDL</dd>
+          </div>
+          <div class="skill-row">
+            <dt>Embedded</dt>
+            <dd>STM32, ESP32, CubeIDE, CubeMX, PlatformIO</dd>
+          </div>
+          <div class="skill-row">
+            <dt>Vision &amp; UI</dt>
+            <dd>OpenCV, MediaPipe, Qt / PySide6</dd>
+          </div>
+          <div class="skill-row">
+            <dt>Tools</dt>
+            <dd>Linux, Git, Docker, Kubernetes</dd>
+          </div>
+          <div class="skill-row">
+            <dt>Web</dt>
+            <dd>Basic web technologies</dd>
+          </div>
+        </dl>
+      </section>
+
+      <!-- LANGUAGES -->
+      <section class="section">
+        <h2 class="section-title">Languages</h2>
+
+        <dl class="skills-grid">
+          <div class="skill-row">
+            <dt>English</dt>
+            <dd>C2 Proficient (Technical &amp; Academic, <a class="cefr-link" href="https://www.coe.int/en/web/common-european-framework-reference-languages/level-descriptions">CEFR</a>)</dd>
+          </div>
+        </dl>
+      </section>
+
+      <!-- INTERESTS -->
+      <section class="section">
+        <h2 class="section-title">Interests</h2>
+        <p class="interests-text">
+          TinyML, Edge AI, RTOS, Embedded Linux, embedded systems, and hardware–software integration,
+          including model quantization, inference optimization, and computer architecture for
+          real-time automotive, industrial, and consumer sensing.
+        </p>
+      </section>
+    </main>
+  </div>
+</body>
+</html>
