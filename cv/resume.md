@@ -35,7 +35,7 @@ B.Sc. in Computer Engineering
 
 ### Campus Digital Signage System — *Deployed · Individual*
 - Commissioned by the Cultural Affairs Office at the University of Isfahan (Khansar Campus).
-- Deployed containerized Linux kiosks with automated content syncing (posters, news, event countdowns, prayer times), a campus map, and scheduled Azan playback, covering security hardening and power tuning.  
+- Designed and deployed containerized Linux kiosks with automated content syncing (posters, news, event countdowns, prayer times), a campus map, and scheduled Azan playback, covering security hardening and power tuning.  
 **Technologies:** Linux, Docker, Docker Compose, Nginx, Python, React, TypeScript
 
 ### scrollwave — *Team Project*
